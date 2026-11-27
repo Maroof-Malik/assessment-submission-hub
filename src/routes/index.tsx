@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import { DeploymentStatusPanel } from "@/components/deployment-status-panel";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -184,6 +186,8 @@ npm install && npm start`}</code>
             rejected operation rather than a bad row in the database.
           </p>
         </section>
+
+        <DeploymentStatusPanel />
 
         <section className="mt-12 border-t border-border pt-8">
           <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-muted-foreground">
