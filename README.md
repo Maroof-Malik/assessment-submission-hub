@@ -1,24 +1,9 @@
-# Assessment Submission Hub
+# Claims Platform — Fullstack Assessment
 
-I’m sharing the assessment for your completion. Kindly complete and return the assessment same in the file and upload in Git repository
+The assessment lives in [`claims-platform/`](claims-platform/):
 
-This project was built with [Lovable](https://lovable.dev).
+- `backend/` — .NET 8 API (claims workflow, dashboard, Kafka outbox, tests)
+- `frontend/` — Angular app for claimants and claims staff
+- `docs/` — architecture notes and AI working journal
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/bcb64c38-400a-4b30-aa65-5e8fabdd5880).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+See [`claims-platform/README.md`](claims-platform/README.md) for how to run it locally.
